@@ -1,0 +1,29 @@
+NAME Athanos
+LEVEL 4
+PASSWORD AtROps/EJrc6w
+ROOM 0 arcanum
+GENDER 1
+ROLE 3
+STAT_BASE 5 7 6 7 7 4 7 6 5 6 30 15 5 60 0
+STAT_CURR 5 7 6 7 7 4 7 6 5 6 30 15 5 60 0
+PSKILL 6 Athletics~ 2
+PSKILL 42 Brawling~ 2
+PSKILL 1 Concentration~ 2
+PSKILL 54 Conversation~ 2
+PSKILL 24 Education~ 6
+PSKILL 43 Evasion~ 6
+PSKILL 67 First Aid~ 2
+PSKILL 55 Human Perception~ 2
+PSKILL 26 Language: Streetslang~ 2
+PSKILL 38 Local Expert~ 2
+PSKILL 4 Perception~ 2
+PSKILL 57 Persuasion~ 2
+PSKILL 11 Stealth~ 6
+PSKILL 63 Basic Tech~ 6
+PSKILL 2 Conceal/Reveal Object~ 6
+PSKILL 22 Cryptography~ 6
+PSKILL 64 Cybertech~ 6
+PSKILL 66 Electronics/Security Tech~ 6
+PSKILL 50 Handgun~ 6
+PSKILL 37 Library Search~ 6
+EOF

@@ -1,0 +1,533 @@
+ID 1
+        NAME            Concentration
+        SK_TYPE         1
+        STAT            6
+        COST            1
+END
+
+ID 2
+        NAME            Conceal/Reveal Object
+        SK_TYPE         1
+        STAT            1
+        COST            1
+END
+
+ID 3
+        NAME            Lip Reading
+        SK_TYPE         1
+        STAT            1
+        COST            1
+END
+
+ID 4
+        NAME            Perception
+        SK_TYPE         1
+        STAT            1
+        COST            1
+END
+
+ID 5
+        NAME            Tracking
+        SK_TYPE         1
+        STAT            1
+        COST            1
+END
+
+ID 6
+        NAME            Athletics
+        SK_TYPE         2
+        STAT            3
+        COST            1
+END
+
+ID 7
+        NAME            Contortionist
+        SK_TYPE         2
+        STAT            3
+        COST            1
+END
+
+ID 8
+        NAME            Dance
+        SK_TYPE         2
+        STAT            3
+        COST            1
+END
+
+ID 9
+        NAME            Endurance
+        SK_TYPE         2
+        STAT            6
+        COST            1
+END
+
+ID 10
+        NAME            Resist Torture/Drugs
+        SK_TYPE         2
+        STAT            6
+        COST            1
+END
+
+ID 11
+        NAME            Stealth
+        SK_TYPE         2
+        STAT            3
+        COST            1
+END
+
+ID 12
+        NAME            Drive Land Vehicle
+        SK_TYPE         3
+        STAT            2
+        COST            1
+END
+
+ID 13
+        NAME            Pilot Air Vehicle
+        SK_TYPE         3
+        STAT            2
+        COST            2
+END
+
+ID 14
+        NAME            Pilot Sea Vehicle
+        SK_TYPE         3
+        STAT            2
+        COST            1
+END
+
+ID 15
+        NAME            Riding
+        SK_TYPE         3
+        STAT            2
+        COST            1
+END
+
+ID 16
+        NAME            Accounting
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 17
+        NAME            Animal Handling
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 18
+        NAME            Bureaucracy
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 19
+        NAME            Business
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 20
+        NAME            Composition
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 21
+        NAME            Criminology
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 22
+        NAME            Cryptography
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 23
+        NAME            Deduction
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 24
+        NAME            Education
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 25
+        NAME            Gamble
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 26
+        NAME            Language: Streetslang
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 27
+        NAME            Language: English
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 28
+        NAME            Language: Spanish
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 29
+        NAME            Language: French
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 30
+        NAME            Language: Chinese
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 31
+        NAME            Language: German
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 32
+        NAME            Language: Italian
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 33
+        NAME            Language: Russian
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 34
+        NAME            Language: Arabic
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 35
+        NAME            Language: Hindi
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 36
+        NAME            Language: Japanese
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 37
+        NAME            Library Search
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 38
+        NAME            Local Expert
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 39
+        NAME            Science
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 40
+        NAME            Tactics 
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 41
+        NAME            Wilderness Survival
+        SK_TYPE         4
+        STAT            1
+        COST            1
+END
+
+ID 42
+        NAME            Brawling
+        SK_TYPE         5
+        STAT            3
+        COST            1
+END
+
+ID 43
+        NAME            Evasion
+        SK_TYPE         5
+        STAT            3
+        COST            1
+END
+
+ID 44
+        NAME            Martial Arts
+        SK_TYPE         5
+        STAT            3
+        COST            2
+END
+
+ID 45
+        NAME            Melee Weapon
+        SK_TYPE         5
+        STAT            3
+        COST            1
+END
+
+ID 46
+        NAME            Acting
+        SK_TYPE         6
+        STAT            5
+        COST            1
+END
+
+ID 47
+        NAME            Play Instrument
+        SK_TYPE         6
+        STAT            4
+        COST            1
+END
+
+ID 48
+        NAME            Archery
+        SK_TYPE         7
+        STAT            2
+        COST            1
+END
+
+ID 49
+        NAME            Autofire
+        SK_TYPE         7
+        STAT            2
+        COST            2
+END
+
+ID 50
+        NAME            Handgun
+        SK_TYPE         7
+        STAT            2
+        COST            1
+END
+
+ID 51
+        NAME            Heavy Weapons
+        SK_TYPE         7
+        STAT            2
+        COST            2
+END
+
+ID 52
+        NAME            Shoulder Arms
+        SK_TYPE         7
+        STAT            2
+        COST            1
+END
+
+ID 53
+        NAME            Bribery
+        SK_TYPE         8
+        STAT            5
+        COST            1
+END
+
+ID 54
+        NAME            Conversation
+        SK_TYPE         8
+        STAT            10
+        COST            1
+END
+
+ID 55
+        NAME            Human Perception
+        SK_TYPE         8
+        STAT            10
+        COST            1
+END
+
+ID 56
+        NAME            Interrogation
+        SK_TYPE         8
+        STAT            5
+        COST            1
+END
+
+ID 57
+        NAME            Persuasion
+        SK_TYPE         8
+        STAT            5
+        COST            1
+END
+
+ID 58
+        NAME            Personal Grooming
+        SK_TYPE         8
+        STAT            5
+        COST            1
+END
+
+ID 59
+        NAME            Streetwaise
+        SK_TYPE         8
+        STAT            5
+        COST            1
+END
+
+ID 60
+        NAME            Trading
+        SK_TYPE         8
+        STAT            5
+        COST            1
+END
+
+ID 61
+        NAME            Wardrobe and Style
+        SK_TYPE         8
+        STAT            5
+        COST            1
+END
+
+ID 62
+        NAME            Air Vehicle Tech
+        SK_TYPE         9
+        STAT            4
+        COST            1
+END
+
+ID 63
+        NAME            Basic Tech
+        SK_TYPE         9
+        STAT            4
+        COST            1
+END
+
+ID 64
+        NAME            Cybertech
+        SK_TYPE         9
+        STAT            4
+        COST            1
+END
+
+ID 65
+        NAME            Demolitions
+        SK_TYPE         9
+        STAT            4
+        COST            2
+END
+
+ID 66
+        NAME            Electronics/Security Tech
+        SK_TYPE         9
+        STAT            4
+        COST            2
+END
+
+ID 67
+        NAME            First Aid
+        SK_TYPE         9
+        STAT            4
+        COST            1
+END
+
+ID 68
+        NAME            Forgery
+        SK_TYPE         9
+        STAT            4
+        COST            1
+END
+
+ID 69
+        NAME            Land Vehicle Tech
+        SK_TYPE         9
+        STAT            4
+        COST            1
+END
+
+ID 70
+        NAME            Paint/Draw/Sculpt
+        SK_TYPE         9
+        STAT            4
+        COST            1
+END
+
+ID 71
+        NAME            Paramedic
+        SK_TYPE         9
+        STAT            4
+        COST            2
+END
+
+ID 72
+        NAME            Photography/Film
+        SK_TYPE         9
+        STAT            4
+        COST            1
+END
+
+ID 73
+        NAME            Pick Lock
+        SK_TYPE         9
+        STAT            4
+        COST            1
+END
+
+ID 74
+        NAME            Pick Pocket
+        SK_TYPE         9
+        STAT            4
+        COST            1
+END
+
+ID 75
+        NAME            Sea Vehicle Tech
+        SK_TYPE         9
+        STAT            4
+        COST            1
+END
+
+ID 76
+        NAME            Weaponstech
+        SK_TYPE         9
+        STAT            4
+        COST            1
+END
+
+EOF

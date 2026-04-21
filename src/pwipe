@@ -1,0 +1,13 @@
+#!/bin/bash
+
+# Define the directory you want to clean
+players="../players"
+
+# Check if the specified directory exists
+if [ -d "$players" ]; then
+    # Remove all files in directory and subdirectories
+    find "$players" -type f -exec rm -f {} \;
+    echo "All files within $players and its subdirectories have been removed."
+else
+    echo "Error: Directory $players does not exist."
+fi

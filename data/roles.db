@@ -1,0 +1,55 @@
+ID 0
+  NAME None
+END
+
+ID 1
+  NAME Rockerboy
+  DESC Rebels and street poets of the Time of the Red, Rockerboys utilize music, art, and speech to challenge authority and inspire the masses against corruption. Through Charismatic Impact, these figures leverage sheer presence to lead loyal followings and influence the hearts and minds of the street.
+END
+
+ID 2
+  NAME Solo
+  DESC Elite fighting machines of the Time of the Red, Solos act as lethal mercenaries and corporate enforcers heavily augmented by cyberware and combat drugs. Through Combat Awareness, they utilize professional training to sharpen battlefield reflexes and divide tactical focus among specialized offensive and defensive abilities.
+END
+
+ID 3
+  NAME Net Runner
+  DESC Electronic wraiths of the post-war era, Netrunners utilize neural interfaces and cyberdecks to infiltrate hardened mainframes and steal high-level secrets. Through the Interface ability, they master computer systems and manipulate electronic environments to bypass Black ICE and seize control of the New NET.
+END
+
+ID 4
+  NAME Tech
+  DESC Addicted to technology and the masters of modification, Techs keep the world running by repairing, building, and inventing crucial hardware in a broken supply chain. Through the Maker ability, they specialize in upgrading gear and fabricating black-market electronics to maintain a deadly edge.
+END
+
+ID 5
+  NAME Medtech
+  DESC Combining medical expertise with mechanical precision, Medtechs serve as the essential healers of the street, patching together bodies that are often more machine than human. Through the Medicine ability, they master specialized fields like surgery, pharmaceuticals, and cryosystems to keep patients alive against all odds in the Time of the Red.
+END
+
+ID 6
+  NAME Media
+  DESC Equipped with vidlinks and press passes, Medias are investigative truth-seekers who expose corporate corruption and government crimes to the masses. Through the Credibility ability, they leverage a reputation for honesty to access restricted information and influence public opinion across the screamsheets of the Data Pool.
+END
+
+ID 7
+  NAME Exec
+  DESC Ambitious junior executives navigating the cutthroat hierarchy of the corporate world, Execs utilize company resources and private strike teams to enforce business interests and neutralize rivals. Through the Teamwork ability, they command a specialized entourage of subordinates who provide both professional support and covert tactical assistance in the field.
+END
+
+ID 8
+  NAME Lawman
+  DESC Dedicated to protecting and serving amidst the chaos of the Time of the Red, Lawmen act as the thin line of defense against cyber-enhanced gangs and rogue mercenaries. Through the Backup ability, they can call upon squads of fellow officers or specialized tactical units to provide lethal reinforcements during high-stakes firefights.
+END
+
+ID 9
+  NAME Fixer
+  DESC Masters of the deal and the black market, Fixers act as essential brokers who move illegal goods and navigate the complex social webs of the street. Through the Operator ability, they leverage vast networks of contacts to source rare resources, negotiate high-stakes favors, and bridge the gap between disparate factions in the Time of the Red.
+END
+
+ID 10
+  NAME Nomad
+  DESC Masters of the open road and sea, Nomads are members of tight-knit family packs that control the vital supply lines between safezones. Through the Moto ability, they gain access to a specialized motorpool of armored vehicles and possess the elite technical skill to pilot any craft across the savage highways of the Time of the Red.
+END
+
+EOF

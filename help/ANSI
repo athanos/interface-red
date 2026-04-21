@@ -1,0 +1,19 @@
+Interface Red supports ANSI colors, and you can access them by using the
+'^' character, followed by the colorkey from the table below:
+
+     ^^a - ^adark azure            ^W^^A - ^Aazure^W
+     ^^b - ^bdark blue             ^W^^B - ^Bblue^W
+     ^^c - ^cdark cyan             ^W^^C - ^Ccyan^W
+     ^^e - ^edark ebony            ^W^^E - ^Eebony^W
+     ^^g - ^gdark green            ^W^^G - ^Ggreen^W
+     ^^j - ^jdark jade             ^W^^J - ^Jjade^W
+     ^^l - ^ldark lime             ^W^^L - ^Llime^W
+     ^^m - ^mdark magenta          ^W^^M - ^Mmagenta^W
+     ^^o - ^odark orange           ^W^^O - ^Oorange^W
+     ^^p - ^pdark pink             ^W^^P - ^Ppink^W
+     ^^r - ^rdark red              ^W^^R - ^Rred^W
+     ^^s - ^sdark silver           ^W^^S - ^Ssilver^W
+     ^^t - ^tdark tan              ^W^^T - ^Ttan^W
+     ^^v - ^vdark violet           ^W^^V - ^Vviolet^W
+     ^^w - ^wdark white            ^W^^W - ^Wwhite^W
+     ^^y - ^ydark yellow           ^W^^Y - ^Yyellow^W

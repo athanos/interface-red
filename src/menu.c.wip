@@ -1,0 +1,40 @@
+//
+//
+// menu.c
+//
+//
+
+#include <stdlib.h>
+
+#include "mud.h"
+
+void MenuExit (SOCKET_DATA *dsock) {
+  if (!dsock)
+    return;
+  if(dsock->sub_menu) {
+    dsock->menu = dsock->sub_menu;
+    dsock->menu_pointer = dsock->sub_pointer;
+    dsock->sub_menu = 0;
+    dsock->sub_pointer = NULL;
+    return;
+  }
+  dsock->menu = MENU_NONE;
+  dsock->menu_pointer = NULL;
+  dsock->sub_pointer = NULL;
+  return;
+}
+
+bool MenuSwitch (SOCKET_DATA *dsock) {
+  if(!dsock || !dsock->unit)
+    return FALSE;
+  switch(dsock->menu) {
+    default: return FALSE; break;
+    case MENU_OLC_ZONE: cmdProcessOLCZoneCommand(dsock->unit, dsock->next_command); break;
+    case MENU_OLC_ROOM: cmdProcessOLCRoomCommand(dsock->unit, dsock->next_command); break;
+    case MENU_OLC_EXIT: cmdProcessOLCExitCommand(dsock->unit, dsock->next_command); break;
+    case MENU_OLC_EXTRA: cmdProcessOLCExtraCommand(dsock->unit, dsock->next_command); break;
+    case MENU_OLC_SKILL: cmdProcessOLCSkillCommand(dsock->unit, dsock->next_command); break;
+  }
+  return TRUE;
+}
+

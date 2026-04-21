@@ -1,0 +1,25 @@
+ID 0
+        MAPID 357
+        NAME Welcome to Arcanum
+        DESC You are somewhere out in the nothingness of space, surrounded by a dark void, while countless stars twinkle in the distance. At the center of the void, an illuminated, swirling vortex draws lost souls toward an infinitely expanding realm of endless adventure. To follow this path, type \C[N]\c or \C[NORTH]\c. \C[HELP MOVEMENT]\c will provide more details.
+        SECTOR 1
+        FLAGS 1028
+        EXIT
+                DIR N
+                ROOM 6
+        END
+END
+
+ID 6
+        MAPID 358
+        NAME In the Dungeon of Trials
+        DESC The small, square chamber is made up entirely out of slightly rounded grey stones. There are a few scattered piles of golden hay in the darkened corners of the chamber. The ceiling is quite low, and the grey stone floor is somewhat dirty. An old, robed half-elf stands at the center of the chamber, and he appears to be beckoning toward you. Use \C[QUEST]\c to view and accept the quest here.
+        SECTOR 1
+        FLAGS 516
+        EXIT
+                DIR S
+                ROOM 0
+        END
+END
+
+EOF
