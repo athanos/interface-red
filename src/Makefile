@@ -10,7 +10,7 @@ RM = rm
 EXE = ir
 PROJECT := $(shell echo $(EXE) | tr A-Z a-z)
 # the mandatory modules to be installed
-MODULES := stats roles skills
+MODULES := stats roles skills editor
 
 C_FLAGS = -Wall -pedantic -Wno-char-subscripts -Wno-unused-variable \
 	  -Wno-pointer-sign -Wno-format-truncation -Wno-format-overflow \

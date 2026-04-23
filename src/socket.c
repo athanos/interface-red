@@ -25,6 +25,7 @@
 #include "move.h"
 #include "roles/roles.h"
 #include "stats/stats.h"
+#include "editor/editor.h"
 
 /* global variables */
 fd_set     fSet;                  /* the socket list for polling       */
@@ -217,9 +218,12 @@ void GameLoop(int control)
 	  case STATE_CONFIRM_ROLE:
             handle_new_connections(dsock, dsock->next_command);
             break;
-          case STATE_PLAYING:
-            handle_cmd_input(dsock, dsock->next_command);
-            break;
+	  case STATE_PLAYING:
+      	    handle_cmd_input(dsock, dsock->next_command);
+    	    break;
+	  case STATE_TEXT_EDITOR:
+	    text_editor_loop(dsock, dsck->next_command);
+	    break;
         }
 
         dsock->next_command[0] = '\0';
@@ -575,6 +579,17 @@ bool text_to_socket(SOCKET_DATA *sock, const char *txt)
   return TRUE;
 }
 
+void  send_to_socket( SOCKET_DATA *dsock, const char *format, ...) {
+  if(format && *format) {
+    static char buf[MAX_BUFFER];
+    va_list args;
+    va_start(args, format);
+    vsprintf(buf, format, args);
+    va_end(args);
+    text_to_buffer(dsock, buf);
+  }
+}
+
 /*
  * Text_to_buffer()
  *
@@ -701,13 +716,19 @@ void next_cmd_from_buffer(SOCKET_DATA *dsock)
 bool flush_output(SOCKET_DATA *dsock)
 {
   /* nothing to send */
-  if (dsock->top_output <= 0 && !(dsock->bust_prompt && dsock->state == STATE_PLAYING))
+  if (dsock->top_output <= 0 && 
+	!((dsock->bust_prompt && 
+	(dsock->state == STATE_PLAYING || dsock->state == STATE_TEXT_EDITOR))))
     return TRUE;
 
   /* bust a prompt */
   if (dsock->state == STATE_PLAYING && dsock->bust_prompt)
   {
     text_to_buffer(dsock, "\n\rArcanum:> ");
+    dsock->bust_prompt = FALSE;
+  }
+  else if(dsock->state == STATE_TEXT_EDITOR && dsock->bust_prompt) {
+    text_to_buffer(dsock, "] ");
     dsock->bust_prompt = FALSE;
   }
 
@@ -1067,7 +1088,9 @@ void handle_new_connections(SOCKET_DATA *dsock, char *arg)
 
 void clear_socket(SOCKET_DATA *sock_new, int sock)
 {
-  memset(sock_new, 0, sizeof(*sock_new));
+  if(sock_new->text_editor) buffer_free(sock_new->text_editor);
+//  memset(sock_new, 0, sizeof(*sock_new));
+  bzero(sock_new, sizeof(*sock_new));
 
   sock_new->control        =  sock;
   sock_new->state          =  STATE_NEW_NAME;
@@ -1075,6 +1098,11 @@ void clear_socket(SOCKET_DATA *sock_new, int sock)
   sock_new->unit         =  NULL;
   sock_new->top_output     =  0;
   sock_new->events         =  AllocList();
+
+  sock_new->text_editor    = NULL;
+  sock_new->text_pointer   = NULL;
+  sock_new->in_text_edit   = FALSE;
+  sock_new->max_text_len   = 0;
 }
 
 /* does the lookup, changes the hostname, and dies */

@@ -56,6 +56,7 @@
 #define STATE_ASK_ROLE		6
 #define STATE_CONFIRM_ROLE	7
 #define STATE_PLAYING          	8
+#define STATE_TEXT_EDITOR       9
 
 #define STATE_INTO_GAME		20
 
@@ -181,7 +182,7 @@ enum EquipmentSlots {
 /* define simple types */
 //typedef  unsigned char     bool;
 typedef  short int         sh_int;
-
+typedef  long              bitvector_t;
 
 /******************************
  * End of standard definitons *
@@ -306,6 +307,13 @@ struct socket_data
   unsigned char * out_compress_buf;            /* MCCP support */
   int		  word_wrap;
 
+  bool		  in_text_edit;
+  BUFFER	* text_editor;
+  char		**text_pointer;
+  int		  max_text_len;
+  int		  editor_mode;
+  int		  indent;
+  sh_int	  old_state;
 };
 
 struct unit_data
@@ -512,7 +520,7 @@ int   init_socket             ( void );
 bool  new_socket              ( int sock );
 void  close_socket            ( SOCKET_DATA *sock, bool reconnect );
 bool  read_from_socket        ( SOCKET_DATA *sock );
-bool  text_to_socket          ( SOCKET_DATA *sock, const char *txt );  /* sends the output directly */
+bool  text_to_socket          ( SOCKET_DATA *sock, const char *txt);  /* sends the output directly */
 void  text_to_buffer          ( SOCKET_DATA *sock, const char *txt, ... );  /* buffers the output        */
 void  text_to_unit          ( UNIT_DATA *unit, const char *txt, ... );   /* buffers the output        */
 void  next_cmd_from_buffer    ( SOCKET_DATA *sock );
@@ -521,6 +529,7 @@ void  handle_new_connections  ( SOCKET_DATA *sock, char *arg );
 void  clear_socket            ( SOCKET_DATA *sock_new, int sock );
 void  recycle_sockets         ( void );
 void *lookup_address          ( void *arg );
+void  send_to_socket        ( SOCKET_DATA *dsock, const char *format, ...) __attribute__ ((format (printf, 2, 3)));
 
 /* 
  * strings.c
@@ -558,6 +567,8 @@ extern const char *hisher[];
 extern const char *HeShe[];
 extern const char *HisHer[];
 bool compares(const char *aStr, const char *bStr);
+const char *buffer_string     ( BUFFER *buffer );
+
 
 /*
  * utils.c
@@ -577,6 +588,9 @@ char *GetUnitName(UNIT_DATA *unit, UNIT_DATA *target, bool bArticle);
 bool ShowUnit(UNIT_DATA *unit, UNIT_DATA *target, bool brief);
 void ShowPlayer(UNIT_DATA *unit, UNIT_DATA *target);
 char *GetUnitGender(UNIT_DATA *unit);
+void format_string        (char **ptr_string, int max_width, unsigned int maxlen, bool indent);
+int  count_letters        (const char *string, const char ch, const int strlen);
+int  replace_string       (char **string, const char *a, const char *b, bool all);
 
 /*
  * dice.c

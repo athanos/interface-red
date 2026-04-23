@@ -733,3 +733,7 @@ char *VerboseNumber( int number )
 
         return buf;
 }
+
+const char *buffer_string(BUFFER *buffer) {
+  return buffer->data;
+}

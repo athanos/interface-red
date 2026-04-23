@@ -163,6 +163,7 @@ void cmd_copyover(UNIT_DATA *unit, char *arg)
 
   /* For each playing descriptor, save its state */
   AttachIterator(&Iter, sock_list);
+  log_string("iterator attached from copyover");
   while ((sock = (SOCKET_DATA *) NextInList(&Iter)) != NULL)
   {
     compressEnd(sock, sock->compressing, FALSE);
@@ -184,13 +185,13 @@ void cmd_copyover(UNIT_DATA *unit, char *arg)
     }
   }
   DetachIterator(&Iter);
-
+  log_string("iterator detached from copyover");
   fprintf (fp, "-1\n");
   fclose (fp);
 
   /* close any pending sockets */
   recycle_sockets();
-  
+  log_string("sockets recycled");
   /*
    * feel free to add any additional arguments between the 2nd and 3rd,
    * that is "SocketMud" and buf, but leave the last three in that order,
@@ -240,3 +241,4 @@ void cmd_look(UNIT_DATA *unit, char *arg) {
 
   return;
 }
+
